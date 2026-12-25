@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ziaddevv/LeetCode/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0071-simplify-path](https://github.com/ziaddevv/LeetCode/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/ziaddevv/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0640-solve-the-equation](https://github.com/ziaddevv/LeetCode/tree/master/0640-solve-the-equation) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/ziaddevv/LeetCode/tree/master/0777-swap-adjacent-in-lr-string) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/ziaddevv/LeetCode/tree/master/0071-simplify-path) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/ziaddevv/LeetCode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [3676-count-bowl-subarrays](https://github.com/ziaddevv/LeetCode/tree/master/3676-count-bowl-subarrays) |
 ## Graph Theory
