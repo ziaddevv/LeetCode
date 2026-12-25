@@ -20,7 +20,6 @@ public:
         int i = 0;
         int n = path.size();
         while (i < n) {
-            cout << i << "\n";
             string res = read_char(++i, '.', path);
 
             if (res == ".") {
