@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/ziaddevv/LeetCode/tree/master/0071-simplify-path) |
+| [0155-min-stack](https://github.com/ziaddevv/LeetCode/tree/master/0155-min-stack) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/ziaddevv/LeetCode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [3676-count-bowl-subarrays](https://github.com/ziaddevv/LeetCode/tree/master/3676-count-bowl-subarrays) |
 ## Graph Theory
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/ziaddevv/LeetCode/tree/master/0155-min-stack) |
 | [1797-design-authentication-manager](https://github.com/ziaddevv/LeetCode/tree/master/1797-design-authentication-manager) |
 | [2013-detect-squares](https://github.com/ziaddevv/LeetCode/tree/master/2013-detect-squares) |
 ## Doubly-Linked List
