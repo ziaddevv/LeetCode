@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/ziaddevv/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ziaddevv/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1726-tuple-with-same-product](https://github.com/ziaddevv/LeetCode/tree/master/1726-tuple-with-same-product) |
+| [2013-detect-squares](https://github.com/ziaddevv/LeetCode/tree/master/2013-detect-squares) |
 | [2611-mice-and-cheese](https://github.com/ziaddevv/LeetCode/tree/master/2611-mice-and-cheese) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/ziaddevv/LeetCode/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2766-relocate-marbles](https://github.com/ziaddevv/LeetCode/tree/master/2766-relocate-marbles) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ziaddevv/LeetCode/tree/master/0268-missing-number) |
 | [1726-tuple-with-same-product](https://github.com/ziaddevv/LeetCode/tree/master/1726-tuple-with-same-product) |
 | [1797-design-authentication-manager](https://github.com/ziaddevv/LeetCode/tree/master/1797-design-authentication-manager) |
+| [2013-detect-squares](https://github.com/ziaddevv/LeetCode/tree/master/2013-detect-squares) |
 | [2766-relocate-marbles](https://github.com/ziaddevv/LeetCode/tree/master/2766-relocate-marbles) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ziaddevv/LeetCode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Binary Search
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1726-tuple-with-same-product](https://github.com/ziaddevv/LeetCode/tree/master/1726-tuple-with-same-product) |
+| [2013-detect-squares](https://github.com/ziaddevv/LeetCode/tree/master/2013-detect-squares) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/ziaddevv/LeetCode/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Dynamic Programming
 |  |
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1797-design-authentication-manager](https://github.com/ziaddevv/LeetCode/tree/master/1797-design-authentication-manager) |
+| [2013-detect-squares](https://github.com/ziaddevv/LeetCode/tree/master/2013-detect-squares) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -185,4 +189,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/ziaddevv/LeetCode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
+## Data Stream
+|  |
+| ------- |
+| [2013-detect-squares](https://github.com/ziaddevv/LeetCode/tree/master/2013-detect-squares) |
 <!---LeetCode Topics End-->
