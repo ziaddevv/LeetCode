@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/ziaddevv/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0231-power-of-two](https://github.com/ziaddevv/leet/tree/master/0231-power-of-two) |
 | [1969-minimum-non-zero-product-of-the-array-elements](https://github.com/ziaddevv/LeetCode/tree/master/1969-minimum-non-zero-product-of-the-array-elements) |
 ## Hash Table
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/ziaddevv/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0092-reverse-linked-list-ii](https://github.com/ziaddevv/LeetCode/tree/master/0092-reverse-linked-list-ii) |
 | [1797-design-authentication-manager](https://github.com/ziaddevv/LeetCode/tree/master/1797-design-authentication-manager) |
 ## Design
