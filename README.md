@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1969-minimum-non-zero-product-of-the-array-elements](https://github.com/ziaddevv/LeetCode/tree/master/1969-minimum-non-zero-product-of-the-array-elements) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/ziaddevv/LeetCode/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3115-maximum-prime-difference](https://github.com/ziaddevv/LeetCode/tree/master/3115-maximum-prime-difference) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/ziaddevv/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/ziaddevv/LeetCode/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 | [3618-split-array-by-prime-indices](https://github.com/ziaddevv/LeetCode/tree/master/3618-split-array-by-prime-indices) |
 | [3932-count-k-th-roots-in-a-range](https://github.com/ziaddevv/LeetCode/tree/master/3932-count-k-th-roots-in-a-range) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/ziaddevv/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/ziaddevv/LeetCode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Linear Algebra
 |  |
