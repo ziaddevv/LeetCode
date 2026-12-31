@@ -28,7 +28,6 @@ public:
         ListNode* prev_q = p;
         while (q != nullptr) {
 
-            cout<<q->val<<"\n";
             ListNode*tmp = q;
             if (q->val < x) {
                 prev_q->next = q->next;
